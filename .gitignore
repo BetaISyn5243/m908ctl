@@ -1,0 +1,8 @@
+/m908ctl
+/bin/
+/mouse_m908
+*.exe
+.idea/
+.vscode/
+*.ini
+!presets/*.ini
