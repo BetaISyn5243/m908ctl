@@ -47,7 +47,8 @@ Oyun içi ayarlardan çömel tuşuna bakın. Varsayılan `ctrl_l`. Farklıysa ed
 ## Kurulum (Arch / CachyOS)
 
 ```bash
-cd ~/Projects/m908ctl
+git clone https://github.com/BetaISyn5243/m908ctl.git
+cd m908ctl
 ./contrib/install-backend.sh   # mouse_m908 + udev (sudo)
 # fareyi çıkarıp takın
 go build -o m908ctl .

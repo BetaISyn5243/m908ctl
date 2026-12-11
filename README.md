@@ -1,5 +1,7 @@
 # m908ctl
 
+[![CI](https://github.com/BetaISyn5243/m908ctl/actions/workflows/ci.yml/badge.svg)](https://github.com/BetaISyn5243/m908ctl/actions/workflows/ci.yml)
+
 Linux terminal panel for the **Pusat V8 / Redragon M908 Impact** (`04d9:fc4d`).
 
 Button maps, DPI, and macros are written to **onboard mouse memory** through [mouse_m908](https://github.com/dokutan/mouse_m908). Games such as Warframe receive real HID keyboard events — no Input Remapper, no Piper, no uinput overlay.
@@ -18,7 +20,8 @@ Turkish notes: [README.tr.md](README.tr.md)
 ## Quick start (Arch / CachyOS)
 
 ```bash
-cd ~/Projects/m908ctl
+git clone https://github.com/BetaISyn5243/m908ctl.git
+cd m908ctl
 ./contrib/install-backend.sh   # mouse_m908 + udev (sudo)
 # unplug and replug the mouse
 go build -o m908ctl .
